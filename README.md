@@ -70,7 +70,7 @@
 ## 전체 흐름
 
 ```mermaid
-flowchart LR
+flowchart TD
     A["종목, 투자자, 상호작용 CSV"] --> B["recommend_batch.py"]
     B --> C["recommendations.csv"]
     C --> D["Streamlit 대시보드"]
